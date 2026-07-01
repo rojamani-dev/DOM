@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let parent=document.createElement("div")
+        let child1=document.createElement("h1")
+        let child2=document.createElement("p")
+        child1.innerText="DOM HAS STARTED"
+        child2.innerText="This is p tag information"
+        parent.append(child1)
+        parent.append(child2)
+        document.body.append(parent)
+        console.log(parent)
+    </script>
+    
+</body>
+</html>
